@@ -1,4 +1,3 @@
-
 [[http://d.sam-we.com/Screenshot2.png|alt=2]]
 
 You can go from this (left screenshot) to this (right screenshot),
@@ -12,8 +11,7 @@ by doing this:
 
 3) Add this to application.html.erb just before the ending body tag
 
-    ```<br>
-    <br>
+    ```erb
     <footer class="footer">
       <div class="container">
         <span class="text-muted">Place sticky footer content here.</span>
@@ -23,7 +21,7 @@ by doing this:
 4) In application.html.erb, replace the `<%= yield %>` line with this expanded version:
 
 
-```
+```erb
     <header>
       <!-- Fixed navbar -->
       <nav class="navbar navbar-expand-md navbar-dark bg-dark">
